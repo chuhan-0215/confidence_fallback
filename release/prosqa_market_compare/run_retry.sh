@@ -8,7 +8,7 @@ echo "[$(date '+%H:%M:%S')] == 开始重跑失败模型 =="
 # Direct 模式：10 个新平台等价模型
 echo "[$(date '+%H:%M:%S')] == Direct 模式（10个模型）=="
 python3 prosqa_eval.py --n "$N" --prompt-mode direct \
-  --models deepseek-v4-pro qwen3.7-max glm-5.2 kimi-k2.6 MiniMax-M3 qwen3.7-plus MiniMax-M2.7 gpt-5.4 kimi-k3
+  --models deepseek-v4-pro qwen3.7-max glm-5.2 kimi-k2.6 qwen3.7-plus gpt-5.4 kimi-k3
 
 # CoT 模式：5 个新平台等价模型
 echo "[$(date '+%H:%M:%S')] == CoT 模式（5个模型）=="
